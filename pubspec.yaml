@@ -1,0 +1,45 @@
+name: voco_app
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  http: ^1.6.0
+  geolocator: ^14.0.2
+  speech_to_text: ^7.3.0
+  permission_handler: ^12.0.1
+  shared_preferences: ^2.5.4
+  flutter_map: ^8.2.2
+  latlong2: ^0.9.1
+  google_fonts: ^6.3.3
+  image_picker: ^1.2.1
+  geocoding: ^4.0.0
+  intl: ^0.20.2
+  google_generative_ai: ^0.4.7
+  record: ^6.1.2
+  path_provider: ^2.1.5
+  deepgram_speech_to_text: ^4.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  # 👇 (1) لقد أضفت المكتبة هنا
+  flutter_launcher_icons: ^0.13.1
+
+flutter:
+  uses-material-design: true
+
+# 👇 (2) لقد أضفت إعدادات الأيقونة هنا
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/icon.png"
+  min_sdk_android: 21
